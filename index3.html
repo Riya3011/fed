@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Contact Form</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<div class="form-card">
+    <h2>Get in Touch</h2>
+    <p class="subtitle">We’d love to hear from you</p>
+
+    <form id="contactForm">
+        <div class="field">
+            <input type="text" id="name" required>
+            <label>Name</label>
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <input type="email" id="email" required>
+            <label>Email</label>
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <textarea id="message" rows="4" required></textarea>
+            <label>Message</label>
+            <small class="error"></small>
+        </div>
+
+        <button type="submit">Send Message</button>
+        <p id="success"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+<script defer src="script.js"></script>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Student Registration Form</h2>
+
+<form id="registrationForm">
+
+<label>Name:</label>
+<input type="text" id="name">
+<div class="error" id="nameError"></div>
+
+<label>Email:</label>
+<input type="text" id="email">
+<div class="error" id="emailError"></div>
+
+<label>Password:</label>
+<input type="password" id="password">
+<div class="error" id="passwordError"></div>
+
+<label>Mobile Number:</label>
+<input type="text" id="mobile">
+<div class="error" id="mobileError"></div>
+
+<br>
+<input type="submit" value="Register">
+</form>
+
+<div id="successMessage" class="success"></div>
+</div>
+
+</body>
+</html>
